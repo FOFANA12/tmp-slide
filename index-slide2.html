@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cards Slider Bootstrap 5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background: #f3f5f8;
+        color: #111827;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .page-shell {
+        min-height: 100vh;
+        padding: 4rem 0;
+      }
+
+      .section-kicker {
+        color: #053bff;
+        font-size: .8rem;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+      }
+
+      .section-title {
+        max-width: 760px;
+        margin: .8rem auto 0;
+        font-size: clamp(2rem, 4vw, 3.6rem);
+        font-weight: 900;
+        line-height: 1.05;
+      }
+
+      .cards-carousel {
+        margin-top: 3rem;
+      }
+
+      .slide-card {
+        height: 100%;
+        overflow: hidden;
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        box-shadow: 0 18px 45px rgba(15, 23, 42, .08);
+      }
+
+      .slide-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .slide-card-body {
+        padding: 1.25rem;
+      }
+
+      .slide-card-icon {
+        display: inline-grid;
+        width: 42px;
+        height: 42px;
+        margin-bottom: 1rem;
+        place-items: center;
+        color: #fff;
+        background: #111827;
+        border-radius: 8px;
+        font-size: 1.2rem;
+      }
+
+      .slide-card h3 {
+        font-size: 1.15rem;
+        font-weight: 800;
+      }
+
+      .slide-card p {
+        color: #6b7280;
+      }
+
+      .carousel-control-prev,
+      .carousel-control-next {
+        width: 3.4rem;
+      }
+
+      .carousel-control-prev-icon,
+      .carousel-control-next-icon {
+        width: 2.7rem;
+        height: 2.7rem;
+        background-color: #111827;
+        border-radius: 999px;
+        background-size: 55%;
+      }
+
+      .carousel-indicators {
+        position: static;
+        margin: 2rem 0 0;
+      }
+
+      .carousel-indicators [data-bs-target] {
+        width: 38px;
+        height: 4px;
+        border: 0;
+        border-radius: 999px;
+        background-color: #111827;
+      }
+
+      @media (max-width: 767.98px) {
+        .page-shell {
+          padding: 2.5rem 0;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page-shell d-flex align-items-center">
+      <section class="container">
+        <div class="text-center">
+          <span class="section-kicker">Portfolio</span>
+          <h1 class="section-title">Plusieurs cards qui slide ensemble avec Bootstrap 5</h1>
+          <p class="text-muted mt-3 mb-0">Chaque slide affiche un groupe de cards. Quand le carousel avance, tout le groupe change en meme temps.</p>
+        </div>
+
+        <div id="cardsCarousel" class="carousel slide cards-carousel" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="4500">
+              <div class="row g-4 px-lg-5">
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1011/700/460" alt="Projet branding">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-brush"></i></span>
+                      <h3>Branding Creative</h3>
+                      <p class="mb-0">Identite visuelle moderne pour une marque digitale ambitieuse.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1025/700/460" alt="Projet interface">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-layout-text-window"></i></span>
+                      <h3>Interface Web</h3>
+                      <p class="mb-0">Dashboard clair, responsive et facile a utiliser au quotidien.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1035/700/460" alt="Projet mobile">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-phone"></i></span>
+                      <h3>Mobile First</h3>
+                      <p class="mb-0">Experience adaptee aux petits ecrans avec une navigation simple.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4500">
+              <div class="row g-4 px-lg-5">
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1043/700/460" alt="Projet developpement">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-code-slash"></i></span>
+                      <h3>Developpement</h3>
+                      <p class="mb-0">Code propre, structure maintenable et integration Bootstrap 5.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1050/700/460" alt="Projet marketing">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-megaphone"></i></span>
+                      <h3>Marketing</h3>
+                      <p class="mb-0">Pages efficaces pour presenter une offre et guider les visiteurs.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1067/700/460" alt="Projet SEO">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-graph-up-arrow"></i></span>
+                      <h3>Performance SEO</h3>
+                      <p class="mb-0">Contenu organise, chargement rapide et base technique solide.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4500">
+              <div class="row g-4 px-lg-5">
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1076/700/460" alt="Projet e-commerce">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-bag-check"></i></span>
+                      <h3>E-commerce</h3>
+                      <p class="mb-0">Cards produits, appels a l'action et parcours d'achat lisible.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1080/700/460" alt="Projet application">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-window-stack"></i></span>
+                      <h3>Application Web</h3>
+                      <p class="mb-0">Composants reutilisables pour construire une interface complete.</p>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                  <article class="slide-card">
+                    <img src="https://picsum.photos/id/1084/700/460" alt="Projet support">
+                    <div class="slide-card-body">
+                      <span class="slide-card-icon"><i class="bi bi-headset"></i></span>
+                      <h3>Support Client</h3>
+                      <p class="mb-0">Section claire pour rassurer et accompagner les utilisateurs.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#cardsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Precedent</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#cardsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+          </button>
+
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Groupe 1"></button>
+            <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="1" aria-label="Groupe 2"></button>
+            <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="2" aria-label="Groupe 3"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
